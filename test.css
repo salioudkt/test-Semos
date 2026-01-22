@@ -1,0 +1,23 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+header{
+    background-color: burlywood;
+    color: white;
+}
+nav a{
+    color: black;
+}
+nav a:hover{
+    color: cornflowerblue;
+}
+article h3{
+    color: green;
+}
+aside{
+    text-transform: lowercase;
+    color: grey;
+}
+footer p{
+    color: blue;
+}
